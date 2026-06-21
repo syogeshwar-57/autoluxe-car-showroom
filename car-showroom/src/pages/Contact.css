@@ -1,0 +1,76 @@
+.contact-layout {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 56px;
+  padding-top: 56px;
+  padding-bottom: 80px;
+  align-items: start;
+}
+
+.contact-info h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); margin-bottom: 16px; }
+.contact-info > p { color: var(--text-secondary); line-height: 1.7; margin-bottom: 32px; font-size: 0.95rem; }
+
+.info-cards { display: flex; flex-direction: column; gap: 16px; }
+
+.info-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  padding: 16px 20px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  transition: border-color var(--transition);
+}
+
+.info-card:hover { border-color: var(--border-hover); }
+
+.info-icon { font-size: 1.4rem; flex-shrink: 0; margin-top: 2px; }
+.info-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: var(--accent); margin-bottom: 4px; }
+.info-value { font-size: 0.875rem; color: var(--text-secondary); line-height: 1.5; }
+
+.contact-form-wrap {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 40px;
+}
+
+.contact-form h2 { font-size: 1.5rem; margin-bottom: 28px; }
+
+.submit-btn { width: 100%; justify-content: center; padding: 14px; font-size: 1rem; margin-top: 8px; }
+
+.btn-spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid rgba(0,0,0,0.3);
+  border-top-color: #0a0a0f;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  display: inline-block;
+}
+
+/* Success */
+.success-state {
+  text-align: center;
+  padding: 80px 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.success-icon { font-size: 4rem; animation: bounceIn 0.5s ease; }
+@keyframes bounceIn { 0% { transform: scale(0.5); opacity: 0; } 80% { transform: scale(1.1); } 100% { transform: scale(1); opacity: 1; } }
+.success-state h2 { font-size: 1.8rem; }
+.success-state p { color: var(--text-secondary); line-height: 1.6; }
+
+@media (max-width: 900px) {
+  .contact-layout { grid-template-columns: 1fr; gap: 40px; }
+}
+
+@media (max-width: 600px) {
+  .contact-form-wrap { padding: 24px 20px; }
+}

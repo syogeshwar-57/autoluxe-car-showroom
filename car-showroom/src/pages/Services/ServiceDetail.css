@@ -1,0 +1,104 @@
+.service-detail { animation: fadeInUp 0.3s ease; }
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.service-detail-header {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  margin-bottom: 40px;
+  padding-bottom: 32px;
+  border-bottom: 1px solid var(--border);
+}
+
+.service-big-icon { font-size: 3rem; flex-shrink: 0; margin-top: 8px; }
+
+.service-detail-header h2 {
+  font-size: clamp(1.4rem, 2.5vw, 2rem);
+  margin: 8px 0 12px;
+}
+
+.service-detail-header p {
+  color: var(--text-secondary);
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+.sub-services h3 {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 16px;
+}
+
+.sub-service-list { display: flex; flex-direction: column; gap: 12px; }
+
+.sub-service-card {
+  padding: 20px 24px;
+  cursor: pointer;
+  transition: all var(--transition);
+}
+
+.sub-service-card.selected {
+  border-color: var(--accent);
+  background: var(--bg-card-hover);
+}
+
+.sub-service-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+}
+
+.sub-service-card h4 {
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 4px;
+  color: var(--text-primary);
+}
+
+.sub-service-meta {
+  font-size: 0.8rem;
+  color: var(--text-muted);
+}
+
+.sub-service-price {
+  font-family: 'Playfair Display', serif;
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+
+.sub-service-body {
+  padding-top: 16px;
+  margin-top: 16px;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  animation: fadeInUp 0.2s ease;
+}
+
+.sub-service-body p {
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+.sub-book-btn { align-self: flex-start; }
+
+.service-not-found {
+  text-align: center;
+  padding: 60px 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}

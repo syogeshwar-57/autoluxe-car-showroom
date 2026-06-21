@@ -1,0 +1,97 @@
+.services-layout {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 40px;
+  padding-top: 40px;
+  padding-bottom: 80px;
+  align-items: start;
+}
+
+.services-sidebar {
+  position: sticky;
+  top: 90px;
+}
+
+.services-sidebar h3 {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--border);
+}
+
+.service-nav { display: flex; flex-direction: column; gap: 4px; }
+
+.service-nav-item {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  transition: all var(--transition);
+  border: 1px solid transparent;
+}
+
+.service-nav-item:hover {
+  background: var(--accent-glow);
+  border-color: var(--border);
+}
+
+.service-nav-item.active {
+  background: var(--accent-glow);
+  border-color: var(--border-hover);
+}
+
+.service-nav-icon { font-size: 1.4rem; flex-shrink: 0; }
+
+.service-nav-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 2px;
+}
+
+.service-nav-item.active .service-nav-title { color: var(--accent); }
+
+.service-nav-desc {
+  font-size: 0.75rem;
+  color: var(--text-muted);
+  line-height: 1.3;
+}
+
+/* Overview */
+.services-overview {}
+.services-overview h2 { font-size: clamp(1.5rem, 2.5vw, 2rem); margin-bottom: 12px; }
+.services-overview > p { color: var(--text-secondary); margin-bottom: 32px; }
+
+.service-cards-preview { margin-top: 24px; }
+
+.service-preview-card {
+  padding: 28px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  text-decoration: none;
+  color: inherit;
+}
+
+.service-preview-icon { font-size: 2rem; }
+.service-preview-card h3 { font-size: 1.1rem; }
+.service-preview-card p { font-size: 0.875rem; color: var(--text-secondary); }
+
+.service-preview-count {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--accent);
+  margin-top: auto;
+}
+
+@media (max-width: 900px) {
+  .services-layout { grid-template-columns: 1fr; }
+  .services-sidebar { position: static; }
+  .service-nav { flex-direction: row; flex-wrap: wrap; }
+}
