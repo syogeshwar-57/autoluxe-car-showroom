@@ -8,7 +8,7 @@ export const useCars = (filters = {}) => {
 
   useEffect(() => {
     setLoading(true);
-    // Simulate async fetch from an API
+    // Simulate async fetch from an API  
     const timer = setTimeout(async () => {
       try {
         const { cars: allCars } = await import("../data/cars");
@@ -89,3 +89,4 @@ export const useCarById = (id) => {
 
   return { car, loading };
 };
+
